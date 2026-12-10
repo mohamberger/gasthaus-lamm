@@ -21,7 +21,8 @@ menus:
     menu: /uploads/speisekarten/Gemeinschaftsverpflegung 2026/Lamm KW 51-26.pdf
   - label: Kalenderwoche 50-26 bis 13.12.2026
     menu: /uploads/speisekarten/Gemeinschaftsverpflegung 2026/Lamm KW 50-26.pdf
-  - {}
+  - label: Kalenderwoche 02-27 11.01. - 17.01.2027
+    menu: /uploads/speisekarten/Gemeinschaftsverpflegung%202027/Lamm-KW-02-27.pdf
   - {}
   - {}
   - {}
