@@ -20,6 +20,7 @@ menus:
     menu: /uploads/speisekarten/E-A-R-2027/E-A-R-KW-03-27.pdf
   - label: Kalenderwoche 04-27 25.01. - 31.01.2027
     menu: /uploads/speisekarten/E-A-R-2027/E-A-R-KW-04-27.pdf
-  - {}
+  - label: Kalenderwoche 01-27 01.02. - 07.02.2027
+    menu: /uploads/speisekarten/E-A-R-2027/E-A-R-KW-05-27.pdf
 ---
 
